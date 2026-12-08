@@ -122,6 +122,7 @@ nav:
       - Accueil: langages/index.md
       - 1. Synchrone vs Asynchrone selon les langages: langages/sync-async-langages.md
       - 2. Intercepteurs, clients HTTP, Observable vs Promise: langages/fetch-axios-httpclient-observable-promise.md
+      - 3. Java, Maven, Spring Boot et Docker: langages/java-spring-boot-docker-memo.md
 
   - Déploiement web:
       - Accueil: deploiement-web/index.md

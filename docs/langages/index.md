@@ -10,6 +10,7 @@ Notes issues de conversation avec l'AI, qui explore le fonctionnement des langag
 
 - [Synchrone vs Asynchrone selon les langages](sync-async-langages.md) — où vit l'event loop, microtasks vs macrotasks, et le modèle de concurrence de JS/TS, Python, C, C++, Java et PHP.
 - [Intercepteurs, clients HTTP, Observable vs Promise](fetch-axios-httpclient-observable-promise.md) — Chain of Responsibility, comparatif `fetch`/axios/`HttpClient`, et valeur unique vs flux dans le temps à travers Angular, React et Vue.
+- [ Java, Maven, Spring Boot et Docker](java-spring-boot-docker-memo.md) - 
 
 ---
 
